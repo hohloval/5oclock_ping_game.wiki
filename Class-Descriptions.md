@@ -60,7 +60,7 @@ This class represents the upper and lower boundaries of the stage. They are just
 ***New Attributes***
 - `_text` the text that the message displays
 - `_is_drawn` whether the message is supposed to be drawn or not
-- 
+
 ***New Methods***
 - `set_drawn` sets whether the text is supposed to be drawn or not
 - `draw`updated to draw text
