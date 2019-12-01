@@ -1,12 +1,13 @@
 # Class Descriptions
 Here you will find descriptions of the various classes in our program.
-## MainMenu
+## MainMenu <a name="mainmenu"></a>
 
-## Game
+## Game <a name="game"></a>
 
-## Actor
+## Actor <a name="actor"></a>
 
-### HumanPlayer
+## Subclasses of Actor <a name="subclasses"></a>
+### HumanPlayer 
 
 ### AIPlayer
 
@@ -18,9 +19,9 @@ Here you will find descriptions of the various classes in our program.
 
 ### ScoreBoard
 
-## HighScore
+## HighScore <a name="highscore"></a>
 
-## Button
+## Button <a name="button"></a>
 
 # UML Diagram <a name="diagram"></a>
 Here is a UML diagram which shows the interaction between each of the classes
