@@ -10,7 +10,7 @@ Here you will find the table of contents for this wiki.
 ###  Class Descriptions:
 1. [MainMenu](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#mainmenu)
 2. [Game](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#game)
-3. [Actor](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#actors)
+3. [Actor](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#actor)
 4. [Subclasses of Actor](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#subclasses)
 5. [HighScore](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#highscore)
 6. [Button](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#button)
