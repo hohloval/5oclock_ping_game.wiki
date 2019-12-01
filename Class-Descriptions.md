@@ -3,23 +3,86 @@ Here you will find descriptions of the various classes in our program.
 ## MainMenu <a name="mainmenu"></a>
 
 ## Game <a name="game"></a>
-
+A class which represents the game of Ping. This class creates and manipulates actor objects which represent parts of the game (player paddles, ball, scoreboard) and displays them to the screen.
+### Main Attributes
+- 2 `HumanPlayer` objects (representing player 1 and player 2)
+- 2 `ScoreBoard` objects (one for each player)
+- `Ball` object
+- `start_message` ,`pause_message`, and `game_over_message` Message objects
+- `high_score` object
+- `screen` object representing the game screen
+- Various size attributes (Screen size, start position, x and y boundaries)
+- `_actors` representing a list of all the in game actors
+### Main Methods
+- `on_execute`: The main loop for the game which updates and draws all game objects to the screen. This loop runs until the game ends, or the user exits
+- `on_move`: Moves every object in the game if the game is not paused. 
+- `return_to_menu`: Resets the players' score and exits the loop in `on_execute`
+- `new_round`:  Resets the stage and positions of all the objects in the game for a new round.
 ## Actor <a name="actor"></a>
+This class represents a general object on the game screen. The Game class does not instantiate this object directly, rather it instantiates subclasses of this object. This class should act as a guide for creating a game object class.
+### Main Attributes
+- Position (`_x` and `_y` are the coordinates of the actor)
+- Dimensions (`_width` and `_height` are the dimensions of the actor)
+- `_color` the color of the actor
+- `_speed` the speed of the actor
+### Main Methods
+- `move`: Abstract method which updates the actors position on the screen
+- `draw`: Draws the actor onto the screen, should be overridden if needed
 
 ## Subclasses of Actor <a name="subclasses"></a>
 ### HumanPlayer 
+This class represents the human player and their paddle.
+***New Attributes***
+- `_score` contains the score the player
+
+***New Methods***
+- `reset_pos`: Resets the position of the paddle to the middle (y coordinate) of the screen
+- `move`: given a direction, changes the paddles position accordingly
+- `change_score` increases the `_score` attribute by the given change
 
 ### AIPlayer
-
+This class has been left un-implemented, but you can give it a try! Check out the [Extending the Game](https://github.com/hohloval/5oclock_ping_game/wiki/Extending-our-Game) page.
+This class is supposed to represent the computer opponent, it would have attribute and methods similar to `HumanPlayer` but it would have a move method not based on player input.
 ### Ball
+This class represents the ball.
+***New Attributes***
+- Change in position (`_dx` and `_dy`) represent the amount of pixels the ball travels each frame in a given direction
+
+***New Methods***
+- `move` updated to change the `_dx` and `_dy` if the ball collides with an object. These are determined randomly if the ball hits a paddle, but if it hits the top and bottom, the signs of the variables are flipped
+- `draw` is updated to draw a circle instead of a rectangle
+- `check_collision` checks if the ball would collide with an object if it moves according to the `_dx` and `_dy` values.
+- `new_direction` given a range, it returns random `_dx` and `_dy` values. 
 
 ### Boundaries
-
+This class represents the upper and lower boundaries of the stage. They are just rectangles on the top and bottom of the screen.
 ### Message
-
+***New Attributes***
+- `_text` the text that the message displays
+- `_is_drawn` whether the message is supposed to be drawn or not
+- 
+***New Methods***
+- `set_drawn` sets whether the text is supposed to be drawn or not
+- `draw`updated to draw text
 ### ScoreBoard
+***New Attributes***
+- `_score` the score of the player attached to this scoreboard
+- `_player` the player that this scoreboard is keeping track of
+
+***New Methods***
+- `draw` updated to render text
 
 ## HighScore <a name="highscore"></a>
+A class which represents a high score. It can write and read from a file, as well as draw itself onto a pygame screen.
+### Main Attributes
+- Position: the center of the high score text, given by `_center_x` and `_center_y`
+- `_font_size` the size of the font
+- `_score_file` the file where the score is to be kept
+- `_high_score` the current high_score
+### Main Methods
+- `draw`: draws the high score to the game screen
+- `store_score`: stores the current high score to the specified file
+- `get_score`: reads the current high score from the specified file
 
 ## Button <a name="button"></a>
 
