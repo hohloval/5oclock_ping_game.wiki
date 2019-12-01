@@ -88,3 +88,4 @@ A class which represents a high score. It can write and read from a file, as wel
 
 # UML Diagram <a name="diagram"></a>
 Here is a UML diagram which shows the interaction between each of the classes
+![Imgur](https://imgur.com/Cf7Xbqt)
