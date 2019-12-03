@@ -1,6 +1,15 @@
 # Class Descriptions
 Here you will find descriptions of the various classes in our program.
 ## MainMenu <a name="mainmenu"></a>
+The class that represents Ping's main menu. This is the first thing the user sees. It displays the title and instantiates multiple [Buttons](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions/#button). It is initialized with a [Game](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions/#game) object and a tuple of two integers `width` and `height`.
+### Main Attributes
+- `_buttons`: A list of `Button` objects to be displayed on the screen.
+- `_game`: A `Game` object that can be edited or executed using the buttons.
+- `_surface`: A pygame `Surface` where all the visuals will be drawn.
+- `_high_score`: An integer read from `high_score_value.txt` used to display the current high score.
+### Main Methods
+- `display`: Called by `main.py` to display the main menu and check for user input.
+- `_draw_menu`: Internal method used to actually draw the menu buttons and text to `_surface`.
 
 ## Game <a name="game"></a>
 A class which represents the game of Ping. This class creates and manipulates actor objects which represent parts of the game (player paddles, ball, scoreboard) and displays them to the screen.
