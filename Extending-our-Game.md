@@ -1,1 +1,0 @@
-Here are some ways that you can extend our game to make it even better!
