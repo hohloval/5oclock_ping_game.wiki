@@ -112,13 +112,13 @@ A class which represents a high score. It can write and read from a file, as wel
 - `get_score`: reads the current high score from the specified file
 
 ## Button <a name="button"></a>
-`Button(x: int, y: int, colour: tuple, width: int, height: int, label: str, on_click: Callable)`
+`Button(x: int, y: int, color: tuple, width: int, height: int, label: str, on_click: Callable)`
 
-A class that represents a button. The button is initialized with an x coordinate, y coordinate, colour, width, height, label, and a callback function. When displayed on screen, it's a rectangle drawn with its upper left corner at the given x and y coordinate.
+A class that represents a button. The button is initialized with an x coordinate, y coordinate, color, width, height, label, and a callback function. When displayed on screen, it's a rectangle drawn with its upper left corner at the given x and y coordinate.
 ### Main Attributes
 - `_x`: An integer representing the rectangle's x coordinate.
 - `_y`: An integer representing the rectangle's y coordinate.
-- `_colour`: A tuple storing the RGB value of the button's colour. It contains three integers from 0 to 255.
+- `_color`: A tuple storing the RGB value of the button's color. It contains three integers from 0 to 255.
 - `_width`: An integer representing how wide the rectangle is.
 - `_height`: An integer representing how tall the rectangle is.
 - `_label`: A string representing what text will show on the rectangle.
