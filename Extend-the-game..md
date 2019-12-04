@@ -1,4 +1,4 @@
-There are many different ways to extend Ping. It can be cosmetic, functional or simply convenience. Here are some example for a few of them:
+There are many different ways to extend Ping. It can be cosmetic or functional. Here is an example of each.
 # Cosmetic
 A straightforward way to extend the cosmetics of the game is to make it more colorful. 
 ## Change boundary colors
