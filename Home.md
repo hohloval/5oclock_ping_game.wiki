@@ -5,7 +5,7 @@ Here you will find the table of contents for this wiki.
 ### Overview:
 1. [File Structure](https://github.com/hohloval/5oclock_ping_game/wiki/File-Structure)
 2. [Class Diagrams](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#diagram)
-3. [Extending the Game](https://github.com/hohloval/5oclock_ping_game/wiki/Extending-our-Game)
+3. [Extending the Game](https://github.com/hohloval/5oclock_ping_game/wiki/Extend-the-game.)
 
 ###  Class Descriptions:
 1. [MainMenu](https://github.com/hohloval/5oclock_ping_game/wiki/Class-Descriptions#mainmenu)
