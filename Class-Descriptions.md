@@ -82,7 +82,7 @@ This class represents the upper and lower boundaries of the stage. They are just
 - `draw` updated to render text
 
 ## HighScore <a name="highscore"></a>
-A class which represents a high score. It can write and read from a file, as well as draw itself onto a pygame screen.
+A class which represents a high score. It can write and read from a file, as well as draw itself onto a Pygame surface.
 ### Main Attributes
 - Position: the center of the high score text, given by `_center_x` and `_center_y`
 - `_font_size` the size of the font
@@ -94,6 +94,20 @@ A class which represents a high score. It can write and read from a file, as wel
 - `get_score`: reads the current high score from the specified file
 
 ## Button <a name="button"></a>
+`Button(x: int, y: int, colour: tuple, width: int, height: int, label: str, on_click: Callable)`
+
+A class that represents a button. The button is initialized with an x coordinate, y coordinate, colour, width, height, label, and a callback function. When displayed on screen, it's a rectangle drawn with its upper left corner at the given x and y coordinate.
+### Main Attributes
+- `_x`: An integer representing the rectangle's x coordinate.
+- `_y`: An integer representing the rectangle's y coordinate.
+- `_colour`: A tuple storing the RGB value of the button's colour. It contains three integers from 0 to 255.
+- `_width`: An integer representing how wide the rectangle is.
+- `_height`: An integer representing how tall the rectangle is.
+- `_label`: A string representing what text will show on the rectangle.
+- `on_click`: A callback function that runs every time the user clicks the button.
+### Main Methods
+- `draw(surface: Surface)`: Draws the button's rectangle with its label on the given Pygame `Surface`.
+- `get_rect`: Returns the Pygame `Rect` object that this button represents.
 
 # UML Diagram <a name="diagram"></a>
 Here is a UML diagram which shows the interaction between each of the classes.
