@@ -8,4 +8,13 @@ Randomly change the color of the upper and lower bounds as the ball hits them.
 * Call this method on the **upper_bound** and **lower_bound** in the two cases where the ball collides with the boundaries in the **move** method of the **Ball**.
 # Functional
 Adding difficulty to the game is one way to change how the game plays.
-## Give the player the ability to change the height of the paddle.
+## Change paddle height.
+Give the player the ability to change the height of the paddle.
+* Make two methods in the **game** class.
+        * increase_paddle_height : increases paddle height by 10.
+        * decrease_paddle_height : decreases paddle height by 10.
+* Add **up** and **down** buttons in the **menu** class.
+* In the **draw_menu** method, add add a rectangle which will be a physical representation of the in-game paddle according to the current **paddle_height**. 
+
+
+
