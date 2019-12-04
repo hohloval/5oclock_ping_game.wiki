@@ -1,4 +1,4 @@
-There are many different ways to extend Ping. It can be cosmetic or functional. Here is an example of each.
+There are many different ways to extend Ping. They can be cosmetic or functional. Here are examples of each.
 # Cosmetic
 A straightforward way to extend the cosmetics of the game is to make it more colorful. 
 ## Change boundary colors
@@ -9,8 +9,8 @@ Randomly change the color of the upper and lower bounds as the ball hits them.
 
 ![](https://media.giphy.com/media/UvVszlnQTE3FoxAi4x/giphy.gif)
 # Functional
-Adding difficulty to the game is one way to change how the game plays.
-## Change paddle height.
+One example of changing the gameplay is to add difficulty.
+## Change paddle height
 Give the player the ability to change the height of the paddle.
 * Make two methods in the ``game`` class.
   * ``increase_paddle_height`` : increases paddle height by 10.
