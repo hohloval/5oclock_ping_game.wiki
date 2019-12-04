@@ -50,7 +50,7 @@ This class represents the human player and their paddle.
 - `change_score` increases the `_score` attribute by the given change
 
 ### AIPlayer
-This class has been left un-implemented, but you can give it a try! Check out the [Extending the Game](https://github.com/hohloval/5oclock_ping_game/wiki/Extending-our-Game) page.
+This class has been left un-implemented, but you can give it a try! Check out the [Extending the Game](https://github.com/hohloval/5oclock_ping_game/wiki/Extend-the-game.) page.
 This class is supposed to represent the computer opponent, it would have attribute and methods similar to `HumanPlayer` but it would have a move method not based on player input.
 ### Ball
 This class represents the ball.
