@@ -15,7 +15,7 @@ Give the player the ability to change the height of the paddle.
   * **decrease_paddle_height** : decreases paddle height by 10.
 * Add **up** and **down** buttons in the **menu** class.
 * In the **draw_menu** method, add add a rectangle which will be a physical representation of the in-game paddle according to the current **paddle_height**. 
-![](https://giphy.com/gifs/UvVszlnQTE3FoxAi4x/html5)
+![](https://media.giphy.com/media/UvVszlnQTE3FoxAi4x/giphy.gif)
 
 
 
