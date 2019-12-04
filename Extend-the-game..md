@@ -11,10 +11,11 @@ Adding difficulty to the game is one way to change how the game plays.
 ## Change paddle height.
 Give the player the ability to change the height of the paddle.
 * Make two methods in the **game** class.
-        * increase_paddle_height : increases paddle height by 10.
-        * decrease_paddle_height : decreases paddle height by 10.
+  * **increase_paddle_height** : increases paddle height by 10.
+  * **decrease_paddle_height** : decreases paddle height by 10.
 * Add **up** and **down** buttons in the **menu** class.
 * In the **draw_menu** method, add add a rectangle which will be a physical representation of the in-game paddle according to the current **paddle_height**. 
+![](https://giphy.com/gifs/UvVszlnQTE3FoxAi4x/html5)
 
 
 
